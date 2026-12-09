@@ -27,7 +27,7 @@ spec:
         imagePullPolicy: Always
         ports:
         - name: liveness-port
-          containerPort: 27017
+          containerPort: 6379
         readinessProbe:
           httpGet:
             path: /health
