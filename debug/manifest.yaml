@@ -5,5 +5,5 @@ metadata:
     namespace: roboshop
 spec:
   containers:
-    - name: debug
-      image: debug:v1
+  - name: debug
+    image: balumpcs007/debug:v1
