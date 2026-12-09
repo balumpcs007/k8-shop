@@ -41,14 +41,14 @@ spec:
         readinessProbe:
           httpGet:
             path: /health
-            port: 8080
+            port: liveness-port
           failureThreshold: 10
           periodSeconds: 15
 
         livenessProbe:
           httpGet:
             path: /health
-            port: 8080
+            port: liveness-port
           failureThreshold: 10
           periodSeconds: 15
 ---
